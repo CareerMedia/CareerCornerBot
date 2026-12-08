@@ -37,7 +37,7 @@
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -89,7 +89,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -146,7 +146,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -208,7 +208,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -264,7 +264,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -321,7 +321,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -379,7 +379,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -436,7 +436,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -493,7 +493,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -547,7 +547,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
@@ -597,7 +597,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 **Playlists:**
 
-- [Career Corner | Season One](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
+- [Career Corner](https://www.youtube.com/playlist?list=PLloTSYt_DRvgQBC0GX1cNRi48HpwQvwPj)
 
 ### Description
 
